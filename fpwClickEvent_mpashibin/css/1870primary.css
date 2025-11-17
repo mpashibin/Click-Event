@@ -1,0 +1,521 @@
+/* global style resets */
+* {
+	margin: 0;
+	padding: 0;
+	border: 0 none;
+	font-weight: normal;
+	font-style: normal;
+	text-decoration: none;
+	outline-style: none;
+}
+
+ul {
+	list-style-type: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: Tahoma, sans-serif;
+	font-weight: 600;
+	letter-spacing: 1px;
+}
+
+body {
+	font: 12px/1.8 Arial, sans-serif;  /* shortcut for font-size and font-family */
+	color: #76623c;
+	background-color: #524b31;
+	position: relative;
+}
+
+button {
+	cursor: pointer;
+}
+
+/* end global resets */
+
+.wrapper {
+	margin: 0 auto;      /* horizontally center our content */
+	text-align: center;  /* this is for older IE versions */
+	width: 960px;        /* account for browser chrome --- 1024x768 */
+}
+
+audio {
+	border: 1px solid red;
+	width: 50%;
+	height: 200px;
+}
+
+
+#loginForm_wrap {
+	background: #524b31 url(../images/bGrounds/topBground5.jpg) repeat-y 50% 0%;
+	         /*   color      background image  tile in y-axis  50% center and 0% top */
+	/* display: none; */
+}
+
+
+/* Client Login form */
+
+#loginForm {
+	width: 900px;
+	/* top and bottom = 0px, right and left = auto => browser calculates margin */
+	margin: 0 auto;
+	/* position this div relative to normal flow; i.e., relative to where it 
+	   would normally be in normal flow. (eg left: 20px; would add 20 pixels
+	   to this element's current LEFT position */
+	position: relative;
+	padding-bottom: 24px;
+}
+
+
+#loginForm form {
+	padding: 10px 0;  /* top and bottom = 8px, right and left = 0px */
+}
+
+#loginForm h3 {
+	color: #dbdddf;
+	font-weight: normal;
+	text-align: left;
+}
+
+#loginForm p {
+	font: 24px Tahoma;
+	color: #ffffcc;
+	margin-bottom: 10px;
+}
+
+
+#loginForm input {
+	border: 2px solid #4c535d;
+	padding: 5px 3px;
+	color: #4c535d;
+	background: #dbdddf;
+	font-size: 15px;
+	width: 165px;
+	margin-right: 10px;
+	float: left;
+}
+
+
+#loginForm  input.goButton {
+	border: 1px solid #4c535d;
+	color: #5d4c5b;
+	background: #bec3ca;
+	width: auto;
+}
+
+
+#newsletter_login {
+	/* absolutely position this element within its parent element
+	   (the #loginForm div) by setting its top and right properties */
+	position: absolute;
+	top: 0;
+	right: 0;
+	/* border-left: 1px dotted #dbdddf; */
+	padding-left: 2.4em;
+}
+
+
+/* Client login tab */
+
+#loginTab {
+	height: 3px;
+	position: relative;
+	bottom: 0;
+	z-index: 2; /* had to make this at least 2 for it to treat btn as link */
+	/*background: #524b31 url(../images/bGrounds/topBground.png) no-repeat 50% 0%;*/
+}
+
+
+#loginTab p {
+	width: 960px;
+	margin: 0 auto;
+}
+
+
+#loginTab a {
+	float: left;
+	margin-top: 5px;
+	display: block;
+}
+
+
+#loginHook {
+	position: absolute;
+	top: -2px;
+	left: 8px;
+	background: url(../images/loginButton.png) no-repeat;
+	width: 80px;
+	height: 19px;
+	text-indent: -9999px;
+	margin-left: 10px;
+}
+
+
+
+#top {
+	background: #463003 url(../images/bGrounds/logo_backGround.jpg) no-repeat 50% 0%;
+	width: 960px;  /* same as parent's width (div.wrapper) */
+	height: 205px;
+	position: relative;
+}
+
+/* move this image to the right edge of its parent container */
+#logoPic {
+	float: right;
+}
+
+#logo1870 {
+	width: 273px;
+	height: 113px;
+	position: absolute;
+	top: 86px;
+	right: 69px;
+}
+
+/* select diary image */
+#diary {
+	position: absolute;
+	top: -18px;
+	left: 0px;
+	z-index: 1;
+}
+
+.twoColWrapper {
+	width: 960px;
+}
+
+/* set up this container for the Journal image in the left column
+   relatively positioned within its parent div.twoColWrapper */
+.secondaryContainer {
+	background: #463003 url(../images/bGrounds/secondary_backGround.jpg) no-repeat 50% 0%;
+	float: left;   /* float to left edge of parent element (tag) */
+	width: 285px;
+	height: 495px;
+	margin: 0 auto;
+	text-align: center;
+	position: relative;
+}
+
+/* select the journal image */
+#journal {
+	position: absolute;
+	top: 84px;  /* top edge of journal  is 84px down from parent div top edge */
+	left: 14px; /* left edge of journal is 14px to right of parent div left edge */
+}
+
+/* select the <div> whose id attribute is set to a value of "contentWrapper" */
+
+/*
+Set up right column (main content area) 
+*/
+.contentWrapper {
+	background: #463003 url(../images/bGrounds/primary_backGround.jpg) no-repeat;
+	position: relative;
+	width: 675px;
+	height: 495px;
+	float: right;
+	z-index: 2;  /* we need to get on top of diary image so its right-bottom doesn't cover our first two links */
+}
+
+/* select the unordered list of links */
+.nav {
+	position: relative;
+	width: 675px;
+	top: 28px;
+	left: 50px;
+}
+
+/* select all <li>'s inside the ul.nav */
+.nav li {
+	float: left;
+	margin-left: 39px;
+	cursor: pointer;
+}
+
+#first {
+	margin-left: 0px;
+}
+
+.navLIs {
+	background-color: rgba(118, 98, 60, .3);
+	border-radius: 6px;
+	padding-top: 4px;
+	position: relative;
+	top: -4px;
+}
+
+
+.nav li a {
+	display: block;  /* display each link as a block rather than an inline element*/
+	/* hide the link text by sliding them way off to the left of the page */
+	text-indent: -9999px;
+}
+
+
+/* For each of our .nav links set up a background image (since we just
+   moved the text of each of these links offscreen...) */
+   
+#theWar {
+	background: url(../images/navLinks/nav01.png) no-repeat left top;
+	height: 30px;
+	width: 76px;
+}
+
+#theDepot {
+	background: url(../images/navLinks/nav02.png) no-repeat left top;
+	height: 30px;
+	width: 81px;
+}
+
+#gaming1870 {
+	background: url(../images/navLinks/nav03.png) no-repeat left top;
+	height: 30px;
+	width: 118px;
+}
+
+#theArt {
+	background: url(../images/navLinks/nav04.png) no-repeat left top;
+	height: 30px;
+	width: 64px;
+}
+
+#theLibrary {
+	background: url(../images/navLinks/nav05.png) no-repeat left top;
+	height: 30px;
+	width: 66px;
+}
+
+/* Now, when the user mouses over any of our links, reposition the
+   link's background image to slide up so the link image shows
+   the text and a bayonet
+   
+   These images are known as sprites or CSS sprites as we adjust
+   the position of the image based on user action or status of the element */
+   
+#theWar:hover {
+	background: url(../images/navLinks/nav01.png) no-repeat left -30px;
+	height: 30px;
+	width: 76px;
+}
+
+#theDepot:hover {
+	background: url(../images/navLinks/nav02.png) no-repeat left -30px;
+	height: 30px;
+	width: 81px;
+}
+
+#gaming1870:hover {
+	background: url(../images/navLinks/nav03.png) no-repeat left -30px;
+	height: 30px;
+	width: 118px;
+}
+
+#theArt:hover {
+	background: url(../images/navLinks/nav04.png) no-repeat left -30px;
+	height: 30px;
+	width: 64px;
+}
+
+#theLibrary:hover {
+	background: url(../images/navLinks/nav05.png) no-repeat left -30px;
+	height: 30px;
+	width: 66px;
+}
+
+#primaryContainer {
+	position: relative;
+	clear: left;     /* start content of this div below previous element */
+	text-align: left;
+	top: 22px;
+	left: 40px;
+}
+
+/* This div has our polaroid image as well as some text */
+#navDesc {
+	background: url(../images/tornPaper02.png) no-repeat;
+	/* same as
+	background-image: url(../images/tornPaper02.png);
+	background-repeat: no-repeat; */
+	
+	z-index: 3;
+	height: 170px;
+	width: 675px;
+}
+
+
+img.navPolaroid {
+	position: absolute;
+	top: -30px;
+	left: 375px;
+}
+
+/* this is the text in the #navDesc div */
+.tabDesc {
+	position: absolute;
+	top: 15px;
+	left: 5px;
+	width: 320px;
+	padding: 10px;
+	opacity: 0.9;
+	-webkit-transform: rotate(3deg);
+	-moz-transform: rotate(3deg);
+	transform: rotate(3deg);
+	display: none;
+}
+
+#defaultTab {
+	display: block;
+}
+
+/* select all <h3>'s that are descendants of (inside of) elements that
+   have a class value of tabDesc */
+.tabDesc h3 {
+	margin: 0 auto;
+	text-align: center;
+}
+
+#primaryContent {
+	position: relative;
+	width: 600px;
+	height: 220px;
+	margin-top: 20px;
+}
+
+aside.picText {
+	position: absolute;
+	top: 195px;
+	left: -60px;
+	background-color: rgba(200, 200, 200, .5);
+	box-shadow: 2px 2px 8px #555;
+	width: 200px;
+	padding: 5px;
+	text-align: center;
+	border-radius: 4px;
+	z-index: 1;
+	opacity: 0;
+	/* *** Add transition style here to fade in/out opacity over 2 seconds with a default value of ease applied to the transition */
+	transition: opacity 2s ease;
+	
+}
+
+aside.picText > p {
+	font-size: 1.1em;
+	display: none;
+}
+
+#primaryPic {
+	float: left;   /* align the image in this div to the left edge of its parent */
+	width: 133px;
+	height: 220px;
+}
+
+#pic {
+	position: absolute;
+	top: -30px;
+	left: 0px;
+}
+
+#imageTabs {
+	position: absolute;
+	top: 10px;
+	left: -25px;
+}
+
+#motd {
+	float: left;  /* align as much left as we can and cause following content to 
+	                 flow to the right of this element */
+	margin-top: 5px;
+	padding-left: 20px;
+	width: 200px;
+	border-top: 1px dotted #76623c;
+	border-left: 1px dotted;
+	font-family: Tahoma, "Trebuchet MS", sans-serif;
+	font-size: 13px;
+	font-weight: 900;
+	line-height: 1.0em;
+	border-top-left-radius: 12px;
+}
+
+#motd h4 {
+	margin: 0px auto;    /* center this element */
+	text-align: center;  /* center in older versions of IE */
+	font-family: "Trebuchet MS", Arial, sans-serif;
+	font-size: 1.2em;
+	font-weight: 600;
+	line-height: 2.0em;
+	text-shadow: 1px 1px 0px #fff;
+}
+
+#quoteToday {
+	float: left;  /* align as much left as we can and cause following content to 
+	                 flow to the right of this element */
+	margin-top: 5px;
+	margin-left: 10px;
+	padding-left: 20px;
+	width: 200px;
+	border-top: 1px dotted #76623c;
+	border-left: 1px dotted;
+	font-family: Tahoma, "Trebuchet MS", sans-serif;
+	font-size: 0.9em;
+	line-height: 1.4em;
+}
+
+#quoteToday h4 {
+	margin: 0px auto;    /* center this element */
+	text-align: center;  /* center in older versions of IE */
+	font-family: "Tekton Pro", Arial, sans-serif;
+	font-size: 1.4em;
+	font-weight: 600;
+	line-height: 1.8em;
+}
+
+.quoteToday {
+	background-color: #bbb;
+	color: navy;
+	font-family: Verdana;
+	font-weight: 900;
+	border-left: 3px double #76623c;
+	border-top-left-radius: 8px;
+}
+
+.coolClass {
+	box-shadow: 2px 2px 4px #463003;
+}
+
+/* this div will set up the background image and height of the footer area
+   clearing it to the right */
+#footerWrap {
+	height: 50px;
+	background: #000 url(../images/bGrounds/footerBground.jpg) repeat-y 50% 0%;
+	clear: right;
+}
+
+footer {
+	position: relative;
+	width: 948px;
+	text-align: left;
+	padding-top: 5px;
+	padding-left: 10px;
+	padding-bottom: 2em;
+	color: #999;
+	overflow: auto;  /* use scrollbars if necessary */
+	background: url(../images/bottomShadow.png) no-repeat;
+}
+
+footer li {
+	display: inline;  /* display list-items horizontally rather than vertically */
+}
+
+footer address {
+	float: right;
+	text-align: right;
+	padding-right: 15px;
+	
+}
+
+footer a {
+	color: #999;
+}
+
+footer a:hover {
+	color: #dbdddf;
+}
